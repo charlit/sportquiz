@@ -15,5 +15,6 @@
   {"id": 558493, "date": "2026-12-13T17:00:00Z", "comp": "Serie A", "dom": "parma", "ext": "fiorentina"},
   {"id": 565885, "date": "2026-12-13T18:30:00Z", "comp": "Bundesliga", "dom": "werder", "ext": "b04"},
   {"id": 559594, "date": "2026-12-13T19:45:00Z", "comp": "Ligue 1", "dom": "ol", "ext": "om"},
-  {"id": 558489, "date": "2026-12-13T19:45:00Z", "comp": "Serie A", "dom": "napoli", "ext": "milan"}
+  {"id": 558489, "date": "2026-12-13T19:45:00Z", "comp": "Serie A", "dom": "napoli", "ext": "milan"},
+  {"id": 565894, "date": "2026-12-18T19:30:00Z", "comp": "Bundesliga", "dom": "bayern", "ext": "werder"}
 ]
