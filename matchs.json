@@ -1,12 +1,4 @@
 [
-  {"id": 558498, "date": "2026-12-13T11:30:00Z", "comp": "Serie A", "dom": "lazio", "ext": "roma"},
-  {"id": 564787, "date": "2026-12-13T13:00:00Z", "comp": "Liga", "dom": "atleti", "ext": "valencia"},
-  {"id": 559601, "date": "2026-12-13T14:00:00Z", "comp": "Ligue 1", "dom": "lorient", "ext": "losc"},
-  {"id": 559600, "date": "2026-12-13T16:15:00Z", "comp": "Ligue 1", "dom": "rennes", "ext": "monaco"},
-  {"id": 558493, "date": "2026-12-13T17:00:00Z", "comp": "Serie A", "dom": "parma", "ext": "fiorentina"},
-  {"id": 565885, "date": "2026-12-13T18:30:00Z", "comp": "Bundesliga", "dom": "werder", "ext": "b04"},
-  {"id": 559594, "date": "2026-12-13T19:45:00Z", "comp": "Ligue 1", "dom": "ol", "ext": "om"},
-  {"id": 558489, "date": "2026-12-13T19:45:00Z", "comp": "Serie A", "dom": "napoli", "ext": "milan"},
   {"id": 565894, "date": "2026-12-18T19:30:00Z", "comp": "Bundesliga", "dom": "bayern", "ext": "werder"},
   {"id": 565896, "date": "2026-12-19T14:30:00Z", "comp": "Bundesliga", "dom": "b04", "ext": "sge"},
   {"id": 560700, "date": "2026-12-19T17:30:00Z", "comp": "Premier League", "dom": "liverpool", "ext": "spurs"},
