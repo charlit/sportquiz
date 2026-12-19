@@ -8,5 +8,6 @@
   {"id": 560699, "date": "2026-12-20T16:30:00Z", "comp": "Premier League", "dom": "arsenal", "ext": "manutd"},
   {"id": 565893, "date": "2026-12-20T18:30:00Z", "comp": "Bundesliga", "dom": "s04", "ext": "bmg"},
   {"id": 558483, "date": "2026-12-20T19:45:00Z", "comp": "Serie A", "dom": "atalanta", "ext": "napoli"},
-  {"id": 564788, "date": "2026-12-21T20:00:00Z", "comp": "Liga", "dom": "athletic", "ext": "betis"}
+  {"id": 564788, "date": "2026-12-21T20:00:00Z", "comp": "Liga", "dom": "athletic", "ext": "betis"},
+  {"id": 560707, "date": "2026-12-26T20:00:00Z", "comp": "Premier League", "dom": "newcastle", "ext": "mancity"}
 ]
